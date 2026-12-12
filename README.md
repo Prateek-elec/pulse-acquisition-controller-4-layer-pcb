@@ -24,7 +24,26 @@
 - Its twin, the [2-layer version](https://github.com/Prateek-elec/pads-professional-pcb-layouts/tree/main/boards/pulse-acquisition-controller-2-layer) is the same circuit re-routed on 2 layers.
 - 13.6 m of traces in 4,022 segments, from 3.9 mil at fine-pitch pins up to 118.1 mil for power.
 
-> **About this repo.** This is a layout portfolio piece. The circuit belongs to its owner, so the repo shows **the layout only**: screenshots from PADS, images drawn from the board geometry, and the numbers behind them. No schematic, netlist, part numbers or project files are included. The other boards are collected in [pads-professional-pcb-layouts](https://github.com/Prateek-elec/pads-professional-pcb-layouts).
+> **About this repo.** This is a layout portfolio piece, placed and routed by me in PADS Professional. The design belongs to its owner and is shared with their permission: screenshots from PADS, images drawn from the board geometry, the numbers behind them, and the full PADS project under [Design files](#design-files). The other boards are collected in [pads-professional-pcb-layouts](https://github.com/Prateek-elec/pads-professional-pcb-layouts).
+
+## Design files
+
+The full PADS Professional project for this board: **[`pulse-acquisition-controller-4-layer-pads-project.zip`](design-files/pulse-acquisition-controller-4-layer-pads-project.zip)** (5.9 MB).
+
+Unzip it and open `PCB/T200.pcb` in PADS Professional Layout (VX.2.12 or newer).
+
+| Folder | What it holds |
+|---|---|
+| `PCB/Layout/` | Layout database: placement, traces, vias, planes, padstacks, cells |
+| `PCB/Logic/` | Netlist and logic database |
+| `PCB/Config/` | Design rules, DRC and plane settings |
+| `CES/` | Constraint Editor data: net classes and clearances |
+| `PCB/Work/` | PADS working copy, needed for the project to open |
+| `*.prj` | Project file |
+
+Log files were removed, and machine-specific user and computer names were replaced with neutral ones. The project was test-opened in PADS after cleaning.
+
+Shared with the permission of the design's owner, who keeps all rights to it. You may open and study it, but do not manufacture or sell this board without the owner's permission.
 
 ## Screenshots from PADS Professional
 
