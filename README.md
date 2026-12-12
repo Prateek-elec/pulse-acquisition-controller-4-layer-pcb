@@ -130,6 +130,25 @@ The most-used width is **19.7 mil**. Both outer layers run mostly horizontal. Of
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- Industrial pulse measurement with a 4-20 mA output to a PLC
+- Comparing 4-layer and 2-layer routing of the same circuit
+- Mixed-signal grounding reference
+
+## FAQ
+
+<details><summary><b>What changes from 4 to 2 layers?</b></summary>
+
+Without inner planes the via count went from 336 to 657 and routing got longer; ground return paths are harder to control.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **4-20mA PCB design** · **pulse acquisition board** · **industrial DAQ PCB** · **4 layer vs 2 layer PCB** · **ATmega128 PCB layout** · **high voltage pulse counter**.
+
+
 ## More layouts
 
 <table>
