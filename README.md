@@ -21,7 +21,7 @@
 
 - A large 323-part board routed on **4 layers**, with plane layers for ground and supply.
 - Wide pours and traces up to 118 mil for the high-current paths.
-- Its twin [T2000](https://github.com/Prateek-elec/pulse-acquisition-controller-2-layer-pcb) is the same circuit re-routed on 2 layers.
+- Its twin, the [2-layer version](https://github.com/Prateek-elec/pulse-acquisition-controller-2-layer-pcb) is the same circuit re-routed on 2 layers.
 - 13.6 m of traces in 4,022 segments, from 3.9 mil at fine-pitch pins up to 118.1 mil for power.
 
 > **About this repo.** This is a layout portfolio piece. The circuit belongs to its owner, so the repo shows **the layout only**: images drawn from the board geometry and the numbers behind them. No schematic, netlist, part numbers or project files are included. The other boards are collected in [pads-professional-pcb-layouts](https://github.com/Prateek-elec/pads-professional-pcb-layouts).
